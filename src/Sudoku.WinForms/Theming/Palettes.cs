@@ -48,7 +48,7 @@ public static class Palettes
         RelatedCell = Hex("#343C4A"),
         MatchingValue = Hex("#3F5678"),
         ConflictText = Hex("#FF6B6B"),
-        NoteText = Hex("#8E8E93"),
+        NoteText = Hex("#FFD43B"),
     };
 
     public static Theme For(ThemeKind kind) => kind switch
