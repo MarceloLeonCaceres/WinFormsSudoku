@@ -44,9 +44,9 @@ public static class Palettes
         BoxLine = Hex("#D0D0D4"),
         GivenText = Hex("#F2F2F2"),
         UserText = Hex("#6CB2FF"),
-        SelectedCell = Hex("#2F5C94"),
-        RelatedCell = Hex("#2F3036"),
-        MatchingValue = Hex("#3C4F6B"),
+        SelectedCell = Hex("#2E64A8"),
+        RelatedCell = Hex("#343C4A"),
+        MatchingValue = Hex("#3F5678"),
         ConflictText = Hex("#FF6B6B"),
         NoteText = Hex("#8E8E93"),
     };
